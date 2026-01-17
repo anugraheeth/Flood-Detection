@@ -13,8 +13,6 @@ Models/
 │── Detections
       └── run
             └── detection.jpg
-│── Training
-        └── accident_detection_training.ipynb
 │── Flood_detection.py
 │── .gitignore
 │── ReadMe.md
